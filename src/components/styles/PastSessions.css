@@ -1,0 +1,129 @@
+.past-sessions-container {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  min-height: 100vh;
+}
+
+.past-sessions-container h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+  background: linear-gradient(45deg, #fff, #a8e6cf);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sessions-table-container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow-x: auto;
+}
+
+.sessions-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  color: #fff;
+}
+
+.sessions-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #a8e6cf;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.sessions-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sessions-table tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.stress-meter {
+  width: 100%;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.stress-bar {
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  transition: width 0.3s ease;
+}
+
+.stress-bar.before {
+  background: linear-gradient(45deg, #ff4444, #ff6b6b);
+}
+
+.stress-bar.after {
+  background: linear-gradient(45deg, #4CAF50, #67b26f);
+}
+
+.remarks {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.remarks.success {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4CAF50;
+  border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.remarks.warning {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107;
+  border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+@media (max-width: 768px) {
+  .past-sessions-container {
+    padding: 4rem 1rem;
+  }
+
+  .past-sessions-container h1 {
+    font-size: 2rem;
+  }
+
+  .sessions-table-container {
+    padding: 1rem;
+  }
+
+  .sessions-table th,
+  .sessions-table td {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .stress-meter {
+    height: 15px;
+  }
+
+  .stress-bar {
+    font-size: 0.7rem;
+  }
+
+  .remarks {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+  }
+} 
